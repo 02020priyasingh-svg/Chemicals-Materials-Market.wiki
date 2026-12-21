@@ -43,6 +43,3 @@ India: +91 8087085354
 
 U.K.: +44 203 695 0070
 
-Phenylketonuria Market Size, Share, Growth, Analysis, Report, 2034
-
-The phenylketonuria market size is projected to grow from $1.40 billion in 2026 to $2.29 billion by 2034, at a CAGR of 6.3% during the forecast period 2026-2034.
